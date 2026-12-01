@@ -1,4 +1,4 @@
-<h1 align="center"><samp>Hi, I'm Nurzhanat 👋</samp></h1>
+<h1 align="center"><samp>Hi, I'm Nurik 👋</samp></h1>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
@@ -16,6 +16,8 @@
 ### <samp>What I do</samp>
 
 <samp>I build web apps and APIs, provision cloud infrastructure with Terraform, and ship to Kubernetes with CI/CD.</samp>
+
+<samp>See the source code behind my portfolio at [nzhussup-studio](https://github.com/nzhussup-studio).</samp>
 
 ### <samp>What I love</samp>
 
