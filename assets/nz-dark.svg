@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <rect width="36" height="36" rx="8" fill="#282a36"/>
+  <svg x="5" y="11.5" width="26" height="13" viewBox="0 0 256 128" role="img" aria-labelledby="title">
+    <title id="title">NZ.</title>
+    <path fill="#f2eee6" d="M16 108V20h24l52 58V20h24v88H92L40 50v58H16Z"/>
+    <path fill="#f2eee6" d="M128 20h96v22l-62 44h62v22h-96V86l62-44h-62V20Z"/>
+    <circle cx="241" cy="97" r="11" fill="#83bba5"/>
+  </svg>
+</svg>

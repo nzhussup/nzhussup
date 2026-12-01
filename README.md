@@ -1,4 +1,4 @@
-<h1 align="center"><code>Hi, I'm Nurzhanat 👋</code></h1>
+<h1 align="center"><samp>Hi, I'm Nurzhanat 👋</samp></h1>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
@@ -6,36 +6,36 @@
   </a>
 </p>
 
-To check my current CV, [go here](https://nzhussup.dev/curriculum-vitae).
+<samp>To check my current CV, [go here](https://nzhussup.dev/curriculum-vitae).</samp>
 
 <p align="center">
   <img src="./assets/alpine-loop.gif" width="520" alt="A pixel-art skier glides down a snowy slope under a purple moon." /><br />
-  <code>deploy complete. see you on the slopes.</code>
+  <samp>deploy complete. see you on the slopes.</samp>
 </p>
 
-### `What I do`
+### <samp>What I do</samp>
 
-`I build web apps and APIs, provision cloud infrastructure with Terraform, and ship to Kubernetes with CI/CD.`
+<samp>I build web apps and APIs, provision cloud infrastructure with Terraform, and ship to Kubernetes with CI/CD.</samp>
 
-### `What I love`
+### <samp>What I love</samp>
 
-`Good software, clean systems, and learning how things work. Away from the keyboard, you'll usually find me skiing, playing tennis, or hiking.`
+<samp>Good software, clean systems, and learning how things work. Away from the keyboard, you'll usually find me skiing, playing tennis, or hiking.</samp>
 
-### `Tech I use most`
+### <samp>Tech I use most</samp>
 
 ![Tech stack carousel: TypeScript, React, Vue.js, Go, Python, Java, PostgreSQL, Redis, Apache Kafka, RabbitMQ, AWS, Azure, Terraform, Docker, Kubernetes, GitHub Actions, GitLab CI/CD, Argo CD, Datadog, Prometheus, Grafana, TensorFlow](./assets/tech-carousel.svg)
 
-### `GitHub stats`
+### <samp>GitHub stats</samp>
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nzhussup&theme=dracula" alt="Nurzhanat's GitHub stats" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nzhussup&theme=dracula" alt="Nurzhanat's most used languages" />
 </p>
 
-### `Let's connect`
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/nurzhanat-zhussup/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:zhussup.nb@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://nzhussup.dev"><img src="https://img.shields.io/badge/nzhussup.dev-111827?style=for-the-badge&logo=safari&logoColor=white" alt="Website" /></a>
+  <a href="https://www.linkedin.com/in/nurzhanat-zhussup/"><img src="./assets/linkedin.svg" width="36" height="36" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="mailto:zhussup.nb@gmail.com"><img src="./assets/gmail.svg" width="36" height="36" alt="Gmail" /></a>
+  &nbsp;
+  <a href="https://nzhussup.dev"><img src="./assets/nz-dark.svg" width="36" height="36" alt="NZ — personal website" /></a>
 </p>
