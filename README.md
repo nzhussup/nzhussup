@@ -6,12 +6,11 @@
   </a>
 </p>
 
-<samp>To check my current CV, [go here](https://nzhussup.dev/curriculum-vitae).</samp>
-
 <p align="center">
   <img src="./assets/alpine-loop.gif" width="520" alt="A pixel-art skier glides down a snowy slope under a purple moon." /><br />
-  <samp>deploy complete. see you on the slopes.</samp>
 </p>
+
+<samp>To check my current CV, [go here](https://nzhussup.dev/curriculum-vitae).</samp>
 
 ### <samp>What I do</samp>
 
