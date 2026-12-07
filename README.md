@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/alpine-loop.gif" width="520" alt="A pixel-art skier glides down a snowy slope under a purple moon." /><br />
+  <img src="./assets/luchik-loop.gif" width="520" alt="Animated Luchik" /><br />
 </p>
 
 <samp>To check my current CV, [go here](https://nzhussup.dev/curriculum-vitae).</samp>
